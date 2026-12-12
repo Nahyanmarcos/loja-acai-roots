@@ -35,4 +35,14 @@ Nahyan Marcos
 
 ## 📸 Capturas de tela
 
-*Adicionar imagens do projeto nesta seção futuramente.*
+### Página inicial
+![Página inicial](screenshots/Home.png)
+
+### Cardápio
+![Cardápio](screenshots/Cardápio.png)
+
+### Área de pedido
+![Pedido](screenshots/Pedido.png)
+
+### Carrinho
+![Carrinho](screenshots/Carrinho.png)
